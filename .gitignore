@@ -1,0 +1,6 @@
+.predicted-secret.json
+.env
+__pycache__/
+*.pyc
+.bot_state.json
+avatar.png
