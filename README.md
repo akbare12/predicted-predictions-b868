@@ -1,8 +1,8 @@
 # Steady Favourite Carry
 
 [![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://make.fun/bounty/predicted-predictions-week-01)
-[![Paper trading](https://img.shields.io/badge/paper-trading-blue.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/akbare12/predicted-predictions-b868/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/akbare12/predicted-predictions-b868/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01)
 
 Entry for [predicted-predictions-week-01](https://make.fun/bounty/predicted-predictions-week-01):
 a live paper-trading bot on predicted.gg prediction contracts.
